@@ -1,0 +1,183 @@
+body{
+margin:0;
+padding:10px;
+background:darkgreen;
+font-family:Arial;
+}
+.logo-container {
+    display: flex;
+    align-items: center; /* Vertically centers the logo with the text */
+    gap: 12px; /* Space between the image and the name */
+}
+
+/* Style for the Logo Image */
+.nav-logo {
+    width: 40px;  /* Adjust size as needed */
+    height: 40px; /* Adjust size as needed */
+    object-fit: contain; /* Prevents the image from stretching */
+    border-radius: 5px;  /* Optional: rounds the corners of your logo */
+}
+/* Navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* Title */
+.head{
+margin:0;
+}
+
+/* Button container */
+.nav-buttons{
+display:flex;
+gap:10px;
+}
+
+/* Common button style */
+button{
+padding:10px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+color:white;
+}
+
+/* Individual buttons */
+.login{
+background:#28a745;
+}
+
+.shop{
+background:#007bff;
+}
+
+.cart{
+background:#ff9800;
+}
+
+/* Hover effects */
+.login:hover{
+background:#1e7e34;
+}
+
+.shop:hover{
+background:#0056b3;
+}
+
+.cart:hover{
+background:#e68900;
+}
+
+.page{  
+background: rgb(27, 42, 36);
+padding:30px;
+border-radius:12px;
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:300px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.6);
+}
+
+.page h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* INPUT */
+.page input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid rgba(255,255,255,0.1);
+
+background: rgb(36, 53, 46);
+color:#e6f4ea;
+}
+
+.page input:focus{
+border:1px solid #22c55e;
+box-shadow:0 0 6px rgba(34,197,94,0.5);
+outline:none;
+}
+
+/* CHECKBOX */
+.agree{
+display:flex;
+align-items:center;
+gap:8px;
+font-size:14px;
+margin:10px 0;
+}
+
+/* BUTTON */
+.page button{
+width:100%;
+padding:10px;
+border:none;
+border-radius:6px;
+
+background: linear-gradient(135deg,#22c55e,#16a34a);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.page button:hover{
+transform:scale(1.03);
+}
+
+.links{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+
+#sign{
+color:green;
+text-decoration:none;
+}
+
+#forget{
+color:red;
+text-decoration:none;
+}
+
+#msg{
+margin-top:10px;
+color:red;
+}
+.footer{
+background:#222;
+color:white;
+padding:20px;
+margin-top:30px;
+text-align:center;
+}
+
+.footer hr{
+border:0;
+height:1px;
+background:#555;
+margin-bottom:15px;
+}
+
+.footer-content p{
+margin:5px 0;
+font-size:14px;
+}
+
+.footer a{
+color:#ff9800;
+text-decoration:none;
+}
+
+.footer a:hover{
+text-decoration:underline;
+}

@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    padding: 10px;
+    background: #0a192f; /* Deep Navy */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #e6f1ff; /* Light Silver */
+}
+.logo-container {
+    display: flex;
+    align-items: center; /* Vertically centers the logo with the text */
+    gap: 12px; /* Space between the image and the name */
+}
+
+/* Style for the Logo Image */
+.nav-logo {
+    width: 40px;  /* Adjust size as needed */
+    height: 40px; /* Adjust size as needed */
+    object-fit: contain; /* Prevents the image from stretching */
+    border-radius: 5px;  /* Optional: rounds the corners of your logo */
+}
+/* Navbar */
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.head {
+    margin: 0;
+    color: #64ffda; /* Teal Brand Color */
+}
+
+/* Button container */
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Common button style */
+/* Removed display:block and margin:auto from here so it doesn't break your navbar layout */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Individual buttons */
+.login {
+    background: #112240;
+    color: #64ffda;
+    border: 1px solid #64ffda;
+}
+
+.shop {
+    background: #007bff; /* Professional Blue */
+    color: white;
+}
+
+.cart {
+    background: #dc3545; /* Crimson Red for visibility */
+    color: white;
+}
+
+/* Hover effects */
+.login:hover { background: #64ffda; color: #0a192f; }
+.shop:hover { background: #0056b3; }
+.cart:hover { background: #a71d2a; }
+
+/* Cart Item Row */
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #112240; /* Darker Navy card */
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #233554;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Specific "Remove" button inside the cart item */
+.cart-item button {
+    background: #ff4d4d; /* Bright Red */
+    color: white;
+    padding: 5px 12px;
+    margin: 0; /* Override the global margin if needed */
+}
+
+.cart-item button:hover {
+    background: #cc0000;
+}
+
+/* Total Price Section */
+#totalPrice {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #64ffda;
+    padding: 20px;
+    border-top: 2px solid #233554;
+}
+
+/* Main Action Button (e.g., Checkout) */
+.checkout-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 15px 40px;
+    background: #28a745; /* Success Green for Checkout */
+    color: white;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+.checkout-btn:hover {
+    background: #218838;
+    transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+    background: #020c1b;
+    color: #8892b0;
+    padding: 25px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.footer hr {
+    border: 0;
+    height: 1px;
+    background: #233554;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #64ffda;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

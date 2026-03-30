@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+   <header>
+<header class="navbar">
+        <a href="login.html"><button class="login" >LOGIN</button></a>
+<a href="e-comhome.html"><button class="shop">Home</button></a>
+<a href="cart.html"><button class="cart">My Cart</button></a>
+<hr>
+</header>
+<h2>Your Cart</h2>
+
+<div id="cartItems"></div>
+<script>
+function getCart(){
+return JSON.parse(localStorage.getItem("cart")) || [];
+}
+
+
+function renderCart(){
+
+let cart = getCart();
+
+let container = document.getElementById("cartItems");
+let totalBox = document.getElementById("total");
+
+container.innerHTML = "";
+
+if(cart.length === 0){
+container.innerHTML = "<h3>Your cart is empty</h3>";
+if(totalBox) totalBox.innerText = "Total: ₹0";
+return;
+}
+
+let total = 0;
+
+cart.forEach((item, index) => {
+
+let price = parseInt(item.price.toString().replace("₹","")) || 0;
+total += price;
+
+container.innerHTML += `
+<div class="cart-item">
+    <img src="${item.img}" width="100">
+    <h3>${item.name}</h3>
+    <p>${item.description || ""}</p>
+    <p>₹${price}</p>
+
+    <button onclick="removeItem(${index})">Remove</button>
+</div>
+`;
+
+});
+
+// update total
+if(totalBox){
+totalBox.innerText = "Total: ₹" + total;
+}
+}
+
+
+// REMOVE WITHOUT RELOAD
+function removeItem(index){
+
+let cart = getCart();
+
+cart.splice(index, 1);
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+renderCart(); // instant update
+}
+
+
+// INITIAL LOAD
+renderCart();
+function calculateTotal(){
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let total = 0;
+
+cart.forEach(item => {
+let price = Number(item.price.toString().replace(/[^\d]/g, "")) || 0;
+total += price;
+});
+
+return total;
+}
+function showTotal(){
+
+let total = calculateTotal();
+
+document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+</script>
+<div id="cartItems"></div>
+<h2 id="total">Total: ₹0</h2>
+
+<a href="buy.html"><button>Buy Now</button></a>
+<footer class="footer">
+
+<hr>
+
+<div class="footer-content">
+
+<p><strong>Contact Us</strong></p>
+
+<p>Instagram: <a href="#">DeepBlue Deals</a></p>
+<p>Phone: 7843834293</p>
+<p>Email: ecom@gmail.com</p>
+<p>Toll Free: 044 4676348</p>
+
+</div>
+
+</footer>
+</body>
+</html>

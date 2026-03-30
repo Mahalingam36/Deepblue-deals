@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Success</title>
+
+<style>
+body{
+background:#121212;
+color:white;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+/* Container */
+.success-box{
+text-align:center;
+background:#1e1e1e;
+padding:40px;
+border-radius:10px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+animation:fadeIn 1s ease;
+}
+
+/* Checkmark circle */
+.circle{
+width:100px;
+height:100px;
+border-radius:50%;
+border:5px solid #28a745;
+margin:0 auto 20px;
+position:relative;
+animation:scaleUp 0.5s ease;
+}
+
+/* Checkmark */
+.check{
+position:absolute;
+left:25px;
+top:45px;
+width:25px;
+height:50px;
+border-right:5px solid #28a745;
+border-bottom:5px solid #28a745;
+transform:rotate(45deg);
+animation:draw 0.5s ease forwards;
+}
+
+/* Text */
+h1{
+color:#28a745;
+margin-bottom:10px;
+}
+
+p{
+color:#ccc;
+}
+
+/* Button */
+button{
+margin-top:20px;
+padding:10px 20px;
+border:none;
+border-radius:5px;
+background:#28a745;
+color:white;
+cursor:pointer;
+}
+
+/* Animations */
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes scaleUp{
+from{transform:scale(0);}
+to{transform:scale(1);}
+}
+
+@keyframes draw{
+from{
+height:0;
+width:0;
+}
+to{
+height:50px;
+width:25px;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="success-box">
+
+<div class="circle">
+<div class="check"></div>
+</div>
+
+<h1>Order Placed!</h1>
+<p>Your order has been successfully placed.</p>
+
+<button onclick="goHome()">Go to Home</button>
+
+</div>
+
+<script>
+
+// OPTIONAL: clear cart after success
+localStorage.removeItem("cart");
+localStorage.removeItem("buyItem");
+
+function goHome(){
+window.location.href = "e-comhome.html";
+}
+
+</script>
+
+</body>
+</html>

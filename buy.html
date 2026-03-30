@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy</title>
+    <link rel="stylesheet" href="buy.css">
+</head>
+<body>
+    <header>
+<h1 class="head">DeepBlue Deals</H1>
+    <a href="login.html"><button class="login" >LOGIN</button></a>
+<a href="e-comhome.html"><button class="shop">Home</button></a>
+<a href="cart.html"><button class="cart">My Cart</button></a>
+<hr>
+</header>
+<div id="buyContainer"></div>
+<h3 id="totalPrice">Total: ₹0</h3>
+<h2>Checkout</h2>
+
+<form action="order_sucess.html">
+
+<h3>Customer Information</h3>
+
+<label>Full Name</label><br>
+<input type="text" name="name" required><br><br>
+
+<label>Email Address</label><br>
+<input type="email" name="email" required><br><br>
+
+<label>Phone Number</label><br>
+<input type="number" name="phone" required><br><br>
+
+
+<h3>Shipping Address</h3>
+
+<label>Address Line</label><br>
+<input type="text" name="address" required><br><br>
+
+<label>City</label><br>
+<input type="text" name="city" required><br><br>
+
+<label>State</label><br>
+<input type="text" name="state" required><br><br>
+
+<label>Postal Code</label><br>
+<input type="number" name="pincode" required><br><br>
+<label >
+<input type="radio" name="payment" value="upi" >UPI
+</label>
+<Label>
+<input type="radio" name="payment" value="card">Card
+</label>
+<label >
+<input type="radio" name="payment" value="Cash on delivery">Cash on delivery
+</label>
+<!-- UPI Section -->
+<div id="upiSection" class="hidden">
+    <p>Pay using UPI Apps:</p>
+    <button type="button" onclick="payUPI()">Pay via UPI</button>
+</div>
+
+<!-- Card Section -->
+<div id="cardSection" class="hidden">
+    <label>Card Number</label>
+    <input type="text" id="cardNumber">
+
+    <label>Expiry</label>
+    <input type="text" id="expiry">
+
+    <label>CVV</label>
+    <input type="text" id="cvv">
+</div>
+
+<input type="submit" value="Place Order">
+
+
+</form>
+<script src="buy.js">
+    
+</script>
+<footer class="footer">
+
+<hr>
+
+<div class="footer-content">
+
+<p><strong>Contact Us</strong></p>
+
+<p>Instagram: <a href="myshop">DeepBlue Deals</a></p>
+<p>Phone: 7843834293</p>
+<p>Email: ecom@gmail.com</p>
+<p>Toll Free: 044 4676348</p>
+
+</div>
+
+</footer>
+    
+</body>
+</html>
